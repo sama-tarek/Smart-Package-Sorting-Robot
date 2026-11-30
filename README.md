@@ -250,6 +250,7 @@ For detailed information about the Computer Vision implementation, testing proce
 Developed as a collaborative Robotics course project.
 
 **Team:** 
+```
 1- Sama Tarek Abdelhamed
 2- Jana Khaled ELsayed
 3- Toqa Tamer Mohamed 
@@ -260,6 +261,7 @@ Developed as a collaborative Robotics course project.
 8- Kenzy Mahmoud Mohamed 
 9- Maria Atef Samy 
 10- Nada
+```
 ---
 
 **Smart Package Sorting Robot — Bringing Intelligence to Automated Package Sorting.** 🤖
