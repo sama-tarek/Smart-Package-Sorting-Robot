@@ -260,7 +260,7 @@ Developed as a collaborative Robotics course project.
 7- Hanin Mohamed Soliman
 8- Kenzy Mahmoud Mohamed 
 9- Maria Atef Samy 
-10- Nada
+10- Nada Amr Ahmed Mohamed
 ```
 ---
 
