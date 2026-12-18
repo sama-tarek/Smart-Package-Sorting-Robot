@@ -256,8 +256,8 @@ Developed as a collaborative Robotics course project.
 3- Toqa Tamer Mohamed 
 4- Jomana Sameh Samir
 5- Habiba Mohamed Ibrahim
-6- Hanin Khaled Mohey
-7- Hanin Mohamed Soliman
+6- Hanin Khaled Mohey Eldin
+7- Hanien Mohamed Soliman
 8- Kenzy Mahmoud Mohamed 
 9- Maria Atef Samy 
 10- Nada Amr Ahmed Mohamed
